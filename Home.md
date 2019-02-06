@@ -12,8 +12,11 @@ A hotel at Hubballi is interested in putting up an automatic shoe polisher as a 
 • These machines are suitable to use in the hotels.
 
 # EXISTING SOLUTIONS
- https://www.orchids.net.in/shoe-shining-machine.php?gclid=CjwKCAiAqOriBRAfEiwAEb9oXXANrfC0GUob4dIvM8aH6yLxV7QbuO-QUrTZPFvO8JfZ2ZJjmV2EoRoCxUkQAvD_BwE
+# Model No. : OR-SSM-02
+![](https://www.orchids.net.in/images/Shoe-Shining-Machine/2.jpg)
+               Fig 1.
 
+             Table 1.1 
 |reqrirements   | specifications   |
 |---------------|------------------|
 |Operative      | Fully Automatic  |
@@ -25,7 +28,41 @@ A hotel at Hubballi is interested in putting up an automatic shoe polisher as a 
 |Polish Capacity| 200 ml           |
 |Dimensions     | 280 x 370 x 210 m|
 
+
 FEATURES
 High operational fluency
 Energy efficient
 Less maintenance
+
+# ESM4, Shoe Shining Machine(With Sole Cleaner)
+![](https://www.euronics.co.in/wp-content/uploads/2017/11/esm-04-.jpg)![]
+        Table 1.2 
+|reqrirements   | specifications   |
+|---------------|------------------|
+|Material       |	Stainless Steel/Satin Finish|
+|Operation      |	Fully Automatic|
+|Voltage        |	220V / 50Hz|
+|Rated Power    |	40 W|
+|RPM            |	1400|
+|Time Protection|	15 sec|
+|Polish capacity|	200 ML|
+|Dimensions     |	510 x 320 x 495 mm|
+
+# Phantom, KSM6 Shoe Shining Machine
+![](https://4.imimg.com/data4/AT/PH/MY-25667894/phantom-ksm6-shoe-shining-machine-250x250.jpg)
+
+           Table 1.3
+|reqrirements   | specifications           |
+|---------------|--------------------------|       
+|Material       |	Stainless Steel    |
+|Operation      |	Fully Automatic    |
+|Voltage        |	220V / 50Hz        |
+|Rated Power    |	40 W               |
+|RPM            |	1400               |
+|Time Protection|	15 sec             |
+|Polish capacity|	200 ML             |
+|Dimension      |	370 x 370 x 1200 mm|
+
+
+
+
