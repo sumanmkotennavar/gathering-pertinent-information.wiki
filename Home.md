@@ -35,7 +35,9 @@ Energy efficient
 Less maintenance
 
 # ESM4, Shoe Shining Machine(With Sole Cleaner)
+
 ![](https://www.euronics.co.in/wp-content/uploads/2017/11/esm-04-.jpg)![]
+
         Table 1.2 
 |reqrirements   | specifications                    |
 |---------------|------------------                 |
@@ -49,6 +51,7 @@ Less maintenance
 |Dimensions     |	510 x 320 x 495 mm          |
 
 # Phantom, KSM6 Shoe Shining Machine
+
 ![](https://4.imimg.com/data4/AT/PH/MY-25667894/phantom-ksm6-shoe-shining-machine-250x250.jpg)
 
            Table 1.3
